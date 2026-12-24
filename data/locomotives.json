@@ -1,0 +1,46 @@
+[
+    {
+        "slug": "rudyard",
+        "name": "Rudyard",
+        "type": "Steam",
+        "built": 1930,
+        "status": "Under restoration",
+        "summary": "A Great Western pannier tank that shunted for decades and is now being rebuilt in our workshop.",
+        "story": "Rudyard was built in 1930 by Kerr Stuart in Stoke-on-Trent. The Great Western ordered 250 of its 5700 Class pannier tanks from outside firms because Swindon couldn't keep up. She spent her first years on light goods and shunting, with some passenger trains too. She was withdrawn in 1962 and worked at a Midlands colliery until it closed. Our volunteers bought her from a scrapyard in 1974 and brought her home by road. Decades outside left her in poor condition. The boiler barrel is thin and needs new tubes, the firebox has cracked stays, and the pannier tanks are rusted through in places. We have stripped her to the frame and begun the boiler repairs. Your donations will pay for the new boiler tubes, steel plate for the tanks and a boiler inspection. They will also fund the machining of the wheels, so she can work on our line again.",
+        "image": "/images/rudyard.webp",
+        "alt": "A black pannier tank steam locomotive stripped of its boiler fittings and standing in the workshop during restoration"
+    },
+    {
+        "slug": "the-wrekin",
+        "name": "The Wrekin",
+        "type": "Steam",
+        "built": 1935,
+        "status": "Running",
+        "summary": "A Black Five mixed-traffic locomotive, built at Crewe and now hauling our passenger trains.",
+        "story": "The Wrekin was built at Crewe Works in 1935 as one of Stanier's Black Fives, the go-anywhere engines that worked both passenger and goods trains. She spent her working life on the London Midland lines and was still in traffic in 1968, the last year of steam on British Railways. After withdrawal she went to a scrapyard in South Wales. Our members bought her there in the 1970s and returned her to steam after a long rebuild. She now pulls our main passenger trains. She is one of the railway's strongest engines, and she copes easily with our steepest gradients.",
+        "image": "/images/the-wrekin.webp",
+        "alt": "A black LMS Black Five steam locomotive with a train of maroon coaches at a station platform"
+    },
+    {
+        "slug": "the-knotty",
+        "name": "The Knotty",
+        "type": "Diesel",
+        "built": 1960,
+        "status": "Running",
+        "summary": "A Class 08 diesel shunter built at Derby, still moving our coaches and wagons every day.",
+        "story": "The Knotty was built at Derby in 1960. She is one of the 996 Class 08 shunters, a record for a British shunter. She spent her first working years moving wagons and coaches around station yards and freight sidings. When British Railways had no more use for her, we bought her. She now moves our coaches and wagons in the station yard. She also rescues failed engines and takes carriages to and from the workshop. Visitors rarely see her work, but the timetable depends on her.",
+        "image": "/images/the-knotty.webp",
+        "alt": "A small green Class 08 diesel shunter standing in a station yard with a rake of coaches"
+    },
+    {
+        "slug": "long-mynd",
+        "name": "Long Mynd",
+        "type": "Diesel",
+        "built": 1961,
+        "status": "Running",
+        "summary": "A Class 37 diesel built at Vulcan Foundry, famous for its tractor-like engine note.",
+        "story": "Long Mynd was built in 1961 at the Vulcan Foundry in Newton-le-Willows. The Class 37 could haul almost any kind of train, from heavy freight to passenger expresses. Enthusiasts nicknamed the class \"tractors\" because of the sound of its engine, and she still has that growl. After years of main-line work she was withdrawn and sold to us. She now hauls our diesel gala trains and our special charters. Visitors can hear her coming long before she appears.",
+        "image": "/images/long-mynd.webp",
+        "alt": "A large blue Class 37 diesel locomotive hauling a passenger train past a signal"
+    }
+]

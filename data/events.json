@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "passenger-day",
+    "name": "Passenger Day",
+    "category": "Passenger day",
+    "date": "2027-01-01",
+    "audience": "Everyone",
+    "station": "[Departure station]",
+    "summary": "Enjoy a regular day of passenger train services.",
+    "details": "Join us for a regular running day and experience the railway's passenger services.",
+    "image": "/images/events/passenger-day.jpg",
+    "alt": "Passenger train operating on the railway"
+  },
+  {
+    "slug": "driver-experience",
+    "name": "Driver Experience",
+    "category": "Experience",
+    "date": "2027-01-01",
+    "audience": "Adults",
+    "station": "[Departure station]",
+    "summary": "Experience the railway from the driver's perspective.",
+    "details": "A special opportunity to experience what it is like to take the controls and learn more about operating a heritage railway.",
+    "image": "/images/events/driver-experience.jpg",
+    "alt": "Driver experience aboard a heritage locomotive"
+  },
+  {
+    "slug": "photography-day",
+    "name": "Photography Day",
+    "category": "Experience",
+    "date": "2027-01-01",
+    "audience": "Everyone",
+    "station": "[Departure station]",
+    "summary": "Enjoy a special day dedicated to railway photography.",
+    "details": "A dedicated photography event offering opportunities to capture the locomotives, trains and railway atmosphere.",
+    "image": "/images/events/photography-day.jpg",
+    "alt": "Heritage locomotive photographed on the railway"
+  },
+  {
+    "slug": "santa-special",
+    "name": "Santa Special",
+    "category": "Themed",
+    "date": "2027-12-11",
+    "audience": "Families",
+    "station": "[Departure station]",
+    "summary": "Celebrate Christmas with a festive journey aboard the Santa Special.",
+    "details": "A festive railway experience for families, bringing Christmas magic to a special heritage train journey.",
+    "image": "/images/events/santa-special.jpg",
+    "alt": "Festively decorated Santa Special train"
+  },
+  {
+    "slug": "murder-mystery-night-express",
+    "name": "Murder Mystery Night Express",
+    "category": "Themed",
+    "date": "2027-01-01",
+    "audience": "Adults",
+    "station": "[Departure station]",
+    "summary": "Step aboard for an evening of railway travel, intrigue and mystery.",
+    "details": "Enjoy a themed evening aboard the Night Express, where guests can immerse themselves in a murder mystery experience.",
+    "image": "/images/events/murder-mystery-night-express.jpg",
+    "alt": "Heritage train ready for an atmospheric evening journey"
+  },
+  {
+    "slug": "food-trip",
+    "name": "Food Trip",
+    "category": "Themed",
+    "date": "2027-01-01",
+    "audience": "Everyone",
+    "station": "[Departure station]",
+    "summary": "Enjoy a special railway trip centred around food and refreshments.",
+    "details": "A themed railway outing combining a heritage train journey with a food experience.",
+    "image": "/images/events/food-trip.jpg",
+    "alt": "Food and refreshments served aboard a heritage train"
+  }
+]
